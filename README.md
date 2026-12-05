@@ -1,6 +1,3 @@
-# TecnoStore Argentina - Plataforma de Catálogo de Productos
-## Visita el sitio web de TecnoStore Argentina haciendo click [AQUÍ](https://www.tecnostorearg.com/). 🚀
----
 ## Descripción del Proyecto
 ### TecnoStore es un e-commerce de electrónica con una trayectoria de más de 15 años y una sólida presencia en redes sociales (+120.000 seguidores en [Instagram](https://www.instagram.com/tecnostorearg/)). Este proyecto busca potenciar sus ventas al establecer una robusta presencia web, captando un nuevo segmento de clientes online.
 ### La plataforma fue diseñada para ofrecer una experiencia de usuario intuitiva, destacando las siguientes funcionalidades clave:
